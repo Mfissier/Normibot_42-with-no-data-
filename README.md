@@ -15,11 +15,11 @@ This project is **officially recognized** and deployed by École 42 Angoulême f
 ## 📸 Project in Action
 
 ### Discord Server Management
-![Discord Server Interface](proof_img/Capture%20d'écran%20du%202025-08-16%2000-55-30.png)
+![Discord Server Interface](Pediluve42.png)
 
 *The bot actively manages the École 42 Angoulême Discord server, handling user verification, role assignment, and channel management.*
 
-![Bot Management Dashboard](proof_img/Capture%20d'écran%20du%202025-08-16%2000-59-37.png)
+![Bot Management Dashboard](Server.png)
 
 *Administrative interface showing the bot's operational status and management capabilities for staff members.*
 
