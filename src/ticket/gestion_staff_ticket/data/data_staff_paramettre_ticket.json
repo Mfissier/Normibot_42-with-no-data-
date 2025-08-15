@@ -1,0 +1,20 @@
+{
+   "id_message": "1122839688470876160",
+   "id_channels": "",
+   "Collection_interaction": {},
+   "config_ticket": {
+      "nbr_ticket": 0,
+      "nbr_ticket_bug": 0,
+      "nbr_ticket_other": 0,
+      "nbr_ticket_perso": 0,
+      "nbr_ticket_urgent": 0,
+      "nbr_ticket_administratif": 0,
+      "nbr_ticket_pedago": 0,
+      "nbr_ticket_event": 0,
+      "channel_staff": [],
+      "ticket_open_by": [],
+      "index_menu": [],
+      "nbr_reponse": 0,
+      "ping": []
+   }
+}
